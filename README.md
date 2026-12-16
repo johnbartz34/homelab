@@ -1,8 +1,8 @@
 # Home Lab
 
-A virtualized small-business network I built to practise Windows Server
-administration, networking, and security. Everything runs on a single
-laptop using Proxmox VE, on an isolated lab network behind its own firewall.
+I'm studying networking and cybersecurity at Sinclair College, and I wanted a place to practice the Windows Server material from class without worrying about breaking anything. So I set up Proxmox on a laptop and built a small company network inside it. It has a firewall, a domain controller, a file server, and a Windows 11 PC to test from.
+
+The whole lab runs on its own network behind OPNsense, so none of it touches the rest of my home network.
 
 ## How it's set up
 
@@ -27,13 +27,10 @@ laptop using Proxmox VE, on an isolated lab network behind its own firewall.
 
 Each of these covers what I built and the problems I hit along the way.
 
-1. [Proxmox and OPNsense](01-proxmox-opnsense.md) - getting the hypervisor and the isolated network running
+1. [Proxmox and OPNsense](01-Proxmox-OPNsense.md) - getting the hypervisor and the isolated network running
 2. [Active Directory](02-active-directory.md) - the domain, DNS, DHCP, OUs and Group Policy
 3. [File server](03-file-server.md) - department shares using AGDLP groups, NTFS permissions, and drives mapped by GPO
 
+## What I got out of it
 
-## Skills shown
-
-Windows Server · Active Directory · Group Policy · DNS · DHCP · NTFS and SMB
-permissions · Proxmox VE · OPNsense · firewalling and NAT · troubleshooting
-with gpresult and Event Viewer
+A lot of hands-on time with Active Directory, Group Policy, DNS, DHCP, share and NTFS permissions, Proxmox and OPNsense.
