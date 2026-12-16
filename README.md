@@ -6,7 +6,7 @@ laptop using Proxmox VE, on an isolated lab network behind its own firewall.
 
 ## How it's set up
 
-![Home lab network diagram](homelab screenshots/lab-diagram.png)
+![Home lab network diagram](homelab%20screenshots/lab-diagram.png)
 
 ## Hardware
 
