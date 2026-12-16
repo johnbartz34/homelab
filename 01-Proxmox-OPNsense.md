@@ -37,9 +37,6 @@ Right after installing, `apt update` failed. A fresh Proxmox install points at t
 
 The installer warned that it only saw 2048 MB and wanted at least 3000 MB to copy the live system to disk. I stopped the VM and gave it 4 GB for the install.
 
-**Lab VMs could ping the internet but couldn't look up names**
-
-Pinging 1.1.1.1 worked, but every DNS lookup came back as "DNS server failure". The routing was fine and OPNsense's DNS resolver was the problem. I turned on query forwarding in Unbound so it sends lookups to my home router instead of resolving everything itself, and DNS started working.
 
 ## Screenshots
 
