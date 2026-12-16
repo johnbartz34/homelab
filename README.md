@@ -6,18 +6,7 @@ laptop using Proxmox VE, on an isolated lab network behind its own firewall.
 
 ## How it's set up
 
-```mermaid
-flowchart TB
-  Internet --> Router["Home router<br/>192.168.42.1"]
-  Router --> vmbr0
-  subgraph PVE["Proxmox host - 192.168.42.50"]
-    vmbr0["vmbr0 (home side)"] --> OPN["OPNsense<br/>LAN 10.10.10.1"]
-    OPN --> vmbr1["vmbr1 (lab network 10.10.10.0/24)"]
-    vmbr1 --> DC01["DC01<br/>AD, DNS, DHCP<br/>10.10.10.10"]
-    vmbr1 --> FS01["FS01<br/>File server<br/>10.10.10.20"]
-    vmbr1 --> CLIENT01["CLIENT01<br/>Windows 11"]
-  end
-```
+![Home lab network diagram](homelab screenshots/lab-diagram.png)
 
 ## Hardware
 
